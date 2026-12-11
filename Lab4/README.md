@@ -2,7 +2,7 @@
 
 Проєкти використовують моделі, контекст SQLite та міграції з [Lab3](../Lab3/SmartHome.Infrastructure/). REST-контролери отримують наявний асинхронний CRUD-сервіс через впровадження залежностей. MVC-застосунок використовує контекст Lab3 у згенерованих контролерах і Razor-представленнях.
 
-[Усі чотири лабораторні](../README.md) · [Окремий PR №4](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/4)
+[Усі лабораторні](../README.md) · [Окремий PR №4](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/4)
 
 ## Збірка і запуск
 

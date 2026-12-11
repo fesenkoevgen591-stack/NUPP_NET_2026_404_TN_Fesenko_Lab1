@@ -1,0 +1,92 @@
+@baseUrl = http://localhost:5085
+@email = reader@example.test
+@password = REPLACE_WITH_YOUR_PASSWORD
+@adminEmail = admin@example.test
+@adminPassword = REPLACE_WITH_YOUR_ADMIN_PASSWORD
+@token = REPLACE_WITH_LOGIN_ACCESS_TOKEN
+@adminToken = REPLACE_WITH_ADMIN_ACCESS_TOKEN
+@refreshToken = REPLACE_WITH_REFRESH_TOKEN
+@userId = REPLACE_WITH_REGISTERED_USER_ID
+@roomId = 00000000-0000-0000-0000-000000000000
+
+POST {{baseUrl}}/auth/register
+Content-Type: application/json
+
+{"email":"{{email}}","password":"{{password}}"}
+
+###
+
+POST {{baseUrl}}/auth/login?useCookies=false
+Content-Type: application/json
+
+{"email":"{{email}}","password":"{{password}}"}
+
+###
+
+GET {{baseUrl}}/api/users/me
+Authorization: Bearer {{token}}
+
+###
+
+POST {{baseUrl}}/auth/refresh
+Content-Type: application/json
+
+{"refreshToken":"{{refreshToken}}"}
+
+###
+
+GET {{baseUrl}}/api/rooms
+
+###
+
+# Без токена цей запит повертає 401.
+POST {{baseUrl}}/api/rooms
+Content-Type: application/json
+
+{"name":"Кухня","floor":1}
+
+###
+
+# Viewer отримає 403.
+POST {{baseUrl}}/api/rooms
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"name":"Кухня","floor":1}
+
+###
+
+POST {{baseUrl}}/auth/login?useCookies=false
+Content-Type: application/json
+
+{"email":"{{adminEmail}}","password":"{{adminPassword}}"}
+
+###
+
+GET {{baseUrl}}/api/users
+Authorization: Bearer {{adminToken}}
+
+###
+
+POST {{baseUrl}}/api/users/{{userId}}/roles
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{"role":"Operator"}
+
+###
+
+POST {{baseUrl}}/api/rooms
+Authorization: Bearer {{adminToken}}
+Content-Type: application/json
+
+{"name":"Кухня","floor":1}
+
+###
+
+# Після надання ролі Operator той самий токен дозволяє створити пристрій.
+POST {{baseUrl}}/api/devices
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"name":"Лампа","isOnline":true,"roomId":"{{roomId}}"}

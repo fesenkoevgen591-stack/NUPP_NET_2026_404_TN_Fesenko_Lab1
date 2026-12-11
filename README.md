@@ -1,6 +1,6 @@
-# Лабораторні роботи 1–4 · SmartHome
+# Лабораторні роботи 1–5 · SmartHome
 
-Чотири лабораторні роботи зібрано в одному рішенні [SmartHome.sln](SmartHome.sln). У кожної роботи є власна папка, а Visual Studio показує проєкти за тими самими групами. Для збірки потрібен .NET 8 SDK.
+П’ять лабораторних робіт зібрано в одному рішенні [SmartHome.sln](SmartHome.sln). У кожної роботи є власна папка, а Visual Studio показує проєкти за тими самими групами. Для збірки потрібен .NET 8 SDK.
 
 | Робота | Тема | Матеріали |
 | --- | --- | --- |
@@ -8,6 +8,7 @@
 | [Lab2](#lab2) | Асинхронний CRUD, LINQ і паралельна обробка | [Папка Lab2](Lab2/) · [Звіт PDF](Lab2/Lab2_Report.pdf) |
 | [Lab3](#lab3) | EF Core, SQLite і міграції | [Папка Lab3](Lab3/) · [Інфраструктура](Lab3/SmartHome.Infrastructure/) |
 | [Lab4](#lab4) | ASP.NET Core REST API, Swagger і MVC | [Папка Lab4](Lab4/) · [Звіт PDF](Lab4/Lab4_Report.pdf) · [PR №4](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/4) |
+| [Lab5](#lab5) | Identity, Bearer-токени та ролі | [Папка Lab5](Lab5/) · [Звіт PDF](Lab5/Lab5_Report.pdf) |
 
 Спільні моделі та сервіси CRUD містяться в [Shared/SmartHome.Common](Shared/SmartHome.Common/).
 
@@ -79,3 +80,15 @@ dotnet run --project Lab4/SmartHome.MVC
 REST і MVC спільно використовують локальну базу `Lab4/SmartHome.Lab4.db`. Щоб переглянути в Lab4 записи, створені консоллю Lab3, можна підключити копію бази Lab3 за інструкцією в [README Lab4](Lab4/README.md#база-даних).
 
 Результати запитів можна переглянути на GitHub у [PDF-звіті Lab4](Lab4/Lab4_Report.pdf). Зміни четвертої роботи зібрано в [окремому PR №4](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/4).
+
+## Lab5
+
+API з реєстрацією, входом і трьома ролями `Viewer`, `Operator`, `Administrator` використовує контролери Lab4 та контекст із моделями Lab3. Читання доступне всім, а зміна даних потребує Bearer-токена й відповідної ролі.
+
+За [інструкцією Lab5](Lab5/README.md#збірка-і-запуск) задайте email і пароль початкового адміністратора, потім запустіть застосунок з кореня репозиторію.
+
+```sh
+dotnet run --project Lab5/SmartHome.Identity.REST
+```
+
+Відкрийте [Swagger Lab5](http://localhost:5085/swagger). Застосунок використовує `Lab5/SmartHome.Lab5.db`. Реальні результати реєстрації, входу й перевірки прав наведено у [звіті Lab5](Lab5/Lab5_Report.pdf).
