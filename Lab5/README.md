@@ -4,7 +4,7 @@ Lab5 додає реєстрацію, вхід із Bearer-токенами та
 
 Користувач [ApplicationUser](../Lab3/SmartHome.Infrastructure/Models/ApplicationUser.cs) успадковується від `IdentityUser` і має поле `DisplayName`. Спільний `SmartHomeContext` успадковується від `IdentityDbContext<ApplicationUser>`. [Міграція AddIdentity](../Lab3/SmartHome.Infrastructure/Migrations/20261211122928_AddIdentity.cs) створює таблиці користувачів і ролей у базі з моделями Lab3.
 
-[Усі лабораторні](../README.md) · [PDF-звіт із фактичними результатами та контрольними запитаннями](Lab5_Report.pdf)
+[Усі лабораторні](../README.md) · [PDF-звіт із фактичними результатами та контрольними запитаннями](Lab5_Report.pdf) · [PR №5 для здачі](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/5)
 
 ## Збірка і запуск
 

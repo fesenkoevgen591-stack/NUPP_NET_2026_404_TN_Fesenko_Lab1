@@ -8,7 +8,7 @@
 | [Lab2](#lab2) | Асинхронний CRUD, LINQ і паралельна обробка | [Папка Lab2](Lab2/) · [Звіт PDF](Lab2/Lab2_Report.pdf) |
 | [Lab3](#lab3) | EF Core, SQLite і міграції | [Папка Lab3](Lab3/) · [Інфраструктура](Lab3/SmartHome.Infrastructure/) |
 | [Lab4](#lab4) | ASP.NET Core REST API, Swagger і MVC | [Папка Lab4](Lab4/) · [Звіт PDF](Lab4/Lab4_Report.pdf) · [PR №4](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/4) |
-| [Lab5](#lab5) | Identity, Bearer-токени та ролі | [Папка Lab5](Lab5/) · [Звіт PDF](Lab5/Lab5_Report.pdf) |
+| [Lab5](#lab5) | Identity, Bearer-токени та ролі | [Папка Lab5](Lab5/) · [Звіт PDF](Lab5/Lab5_Report.pdf) · [PR №5](https://github.com/fesenkoevgen591-stack/NUPP_NET_2026_404_TN_Fesenko_Lab1/pull/5) |
 
 Спільні моделі та сервіси CRUD містяться в [Shared/SmartHome.Common](Shared/SmartHome.Common/).
 
