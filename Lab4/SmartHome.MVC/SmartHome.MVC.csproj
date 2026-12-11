@@ -7,7 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\SmartHome.Infrastructure\SmartHome.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Lab3\SmartHome.Infrastructure\SmartHome.Infrastructure.csproj" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="8.0.22" />
   </ItemGroup>
 </Project>

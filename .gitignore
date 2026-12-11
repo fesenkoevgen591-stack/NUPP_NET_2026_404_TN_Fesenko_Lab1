@@ -430,3 +430,7 @@ FodyWeavers.xsd
 
 # Local Lab4 SQLite database and sidecar files
 SmartHome.Lab4.db*
+
+# Local Lab5 identity data and token protection keys
+SmartHome.Lab5.db*
+Lab5/.keys/

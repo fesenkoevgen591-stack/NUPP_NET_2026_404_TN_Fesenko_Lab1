@@ -1,10 +1,11 @@
 
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using SmartHome.Infrastructure.Models;
 
 namespace SmartHome.Infrastructure;
 
-public class SmartHomeContext : DbContext
+public class SmartHomeContext : IdentityDbContext<ApplicationUser>
 {
     public SmartHomeContext(
         DbContextOptions<SmartHomeContext> options)

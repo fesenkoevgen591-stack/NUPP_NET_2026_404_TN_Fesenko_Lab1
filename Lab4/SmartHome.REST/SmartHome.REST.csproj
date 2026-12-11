@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\SmartHome.Infrastructure\SmartHome.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\Lab3\SmartHome.Infrastructure\SmartHome.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
